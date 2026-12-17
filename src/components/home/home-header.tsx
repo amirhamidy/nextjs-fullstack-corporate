@@ -55,7 +55,7 @@ export default function HomeHeader() {
                     <div dir="rtl" className="hidden md:flex">
                         <div className="rounded-full bg-gradient-to-l from-violet-500/35 via-purple-400/25 to-blue-500/30 p-px transition-all duration-300 hover:bg-purple-600">
                             <Link
-                                href="#"
+                                href="/login"
                                 className="group flex items-center gap-1 rounded-full bg-[#111019] p-1 text-sm transition-colors duration-300 hover:bg-violet-500/20"
                             >
                                 <span className="rounded-full px-4 py-2 font-medium text-white/70 transition-colors duration-200 group-hover:text-white">
